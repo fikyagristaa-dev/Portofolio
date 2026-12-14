@@ -143,7 +143,6 @@ export const activities: Activity[] = [
       { src: "/bukti/pid/pid-3.jpg", alt: "Layar papan interaktif menampilkan langkah pemasangan aplikasi" },
       { src: "/bukti/pid/pid-4.jpg", alt: "Peserta pelatihan dengan laptop di ruang terbuka" },
       { src: "/bukti/pid/pid-5.jpg", alt: "Peserta pelatihan bekerja di meja masing-masing" },
-      { src: "/bukti/pid/pid-6.jpg", alt: "Peserta pelatihan menyimak materi di ruangan" },
     ],
   },
 ];
