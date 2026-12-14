@@ -451,6 +451,34 @@ a:hover {
   min-height: 2.75rem;
 }
 
+/* ---------- bukti kegiatan ---------- */
+
+.evidence {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+  max-width: 62ch;
+}
+
+@media (min-width: 720px) {
+  .evidence {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.evidence img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 1px solid var(--rule);
+  background: var(--accent-soft);
+}
+
 /* ---------- skills ---------- */
 
 .skills {

@@ -30,8 +30,9 @@ export const profile = {
 export const sections: Section[] = [
   { id: "kerja", index: "01", title: "Proyek" },
   { id: "kemampuan", index: "02", title: "Kemampuan" },
-  { id: "latar", index: "03", title: "Latar" },
-  { id: "kontak", index: "04", title: "Kontak" },
+  { id: "kegiatan", index: "03", title: "Kegiatan" },
+  { id: "latar", index: "04", title: "Latar" },
+  { id: "kontak", index: "05", title: "Kontak" },
 ];
 export const projects: Project[] = [
   {
@@ -41,7 +42,7 @@ export const projects: Project[] = [
     detail:
       "Dibangun di atas Elysia.js dan Bun, dilengkapi dokumentasi OpenAPI/Swagger serta halaman uji coba. Pengemasan lewat Docker dan nginx untuk pemasangan di server sendiri.",
     stack: ["TypeScript", "Elysia.js", "Bun", "Docker", "nginx"],
-    repo: "https://github.com/FikyAgristaa/qris-api",
+    repo: "https://github.com/FikyAgristaa-dev/qris-api",
   },
   {
     name: "Judol Hunter",
@@ -50,7 +51,7 @@ export const projects: Project[] = [
     detail:
       "Berisi crawler, ekstraktor nomor rekening bank dan dompet digital yang tercantum di situs, verifikator gambar dengan model visi, penganalisis teks, basis data MySQL, serta dasbor pemantauan berbasis Node.js.",
     stack: ["Node.js", "Python", "MySQL", "PM2"],
-    repo: "https://github.com/FikyAgristaa/judol-hunter",
+    repo: "https://github.com/FikyAgristaa-dev/judol-hunter",
   },
   {
     name: "Kalmetika",
@@ -59,7 +60,7 @@ export const projects: Project[] = [
     detail:
       "Ditulis tanpa kerangka kerja: HTML, CSS, dan JavaScript murni, dengan halaman terpisah per topik supaya mudah dibaca di ponsel saat belajar.",
     stack: ["HTML", "CSS", "JavaScript"],
-    repo: "https://github.com/FikyAgristaa/kalmetika",
+    repo: "https://github.com/FikyAgristaa-dev/kalmetika",
   },
   {
     name: "KyyProjects",
@@ -68,7 +69,7 @@ export const projects: Project[] = [
     detail:
       "Penyesuaian pada lapisan sesi, proses pemasangan perangkat, dan pesan interaktif, lalu dipakai ulang oleh proyek bot lain di akun yang sama.",
     stack: ["JavaScript", "Node.js", "WebSocket"],
-    repo: "https://github.com/FikyAgristaa/KyyProjects",
+    repo: "https://github.com/FikyAgristaa-dev/KyyProjects",
   },
   {
     name: "Kyy Market",
@@ -76,7 +77,7 @@ export const projects: Project[] = [
     detail:
       "Satu halaman statis berisi paket layanan, keunggulan, dan jalur pemesanan. Dibuat sebagai latihan menyusun tata letak penjualan yang cepat dimuat.",
     stack: ["HTML", "CSS"],
-    repo: "https://github.com/FikyAgristaa/produk",
+    repo: "https://github.com/FikyAgristaa-dev/produk",
     demo: "https://produk-kyy.vercel.app",
   },
 ];
@@ -102,6 +103,11 @@ export const skillGroups: { area: string; items: string[]; basis: string }[] = [
     items: ["Linux", "nginx", "Docker", "PM2", "Git", "GitHub", "Cloudflare"],
     basis: "Menjalankan sendiri API dan dasbor di VPS, termasuk TLS dan proses latar.",
   },
+  {
+    area: "Perangkat keras",
+    items: ["Arduino", "Sensor ultrasonik", "Motor DC", "Robot line follower"],
+    basis: "Merakit dan memprogram robot pengikut garis berbasis sensor ultrasonik.",
+  },
 ];
 
 export const timeline = [
@@ -122,5 +128,51 @@ export const timeline = [
     title: "Uji Kompetensi Keahlian",
     place: "SMKN Pasirian",
     body: "Menyusun aplikasi manajemen sekolah berbasis web sebagai syarat kelulusan kompetensi keahlian.",
+  },
+];
+
+export type Activity = {
+  title: string;
+  kind: string;
+  body: string;
+  link?: { label: string; href: string };
+  images?: { src: string; alt: string }[];
+};
+
+export const activities: Activity[] = [
+  {
+    title: "Robot line follower",
+    kind: "Perangkat keras",
+    body: "Merakit dan memprogram robot pengikut garis hitam, memakai sensor ultrasonik untuk membaca jarak dan menghindari halangan di lintasan.",
+  },
+  {
+    title: "Relawan pelatihan Papan Interaktif Digital",
+    kind: "Relawan",
+    body: "Terlibat dalam pembekalan dan praktik penggunaan Papan Interaktif Digital (PID) untuk 46 guru SMP se-Kabupaten Lumajang. Tugasnya membantu guru mencoba perangkat dan menyiapkan materi ajar di papan.",
+    images: [
+      { src: "/bukti/pid/pid-1.jpg", alt: "Ruang kelas dengan papan interaktif besar dan siswa bekerja di laptop" },
+      { src: "/bukti/pid/pid-2.jpg", alt: "Guru-guru duduk dengan laptop menghadap layar digital" },
+      { src: "/bukti/pid/pid-3.jpg", alt: "Layar papan interaktif menampilkan langkah pemasangan aplikasi" },
+      { src: "/bukti/pid/pid-4.jpg", alt: "Peserta pelatihan dengan laptop di ruang terbuka" },
+      { src: "/bukti/pid/pid-5.jpg", alt: "Peserta pelatihan bekerja di meja masing-masing" },
+      { src: "/bukti/pid/pid-6.jpg", alt: "Peserta pelatihan menyimak materi di ruangan" },
+    ],
+  },
+  {
+    title: "TopNesia",
+    kind: "Produk web",
+    body: "Membangun situs top up game dan PPOB: katalog produk, keranjang, pembayaran, dan panel admin. Laravel, MySQL, dan integrasi API penyedia.",
+    link: { label: "topnesia.web.id", href: "https://topnesia.web.id" },
+  },
+  {
+    title: "Panel Pterodactyl",
+    kind: "Infrastruktur",
+    body: "Bertanggung jawab atas panel pengelola server game berbasis Pterodactyl di VPS, termasuk nginx, TLS, Wings, dan pemisahan data antar pengguna.",
+  },
+  {
+    title: "Five Legends",
+    kind: "Proyek bersama",
+    body: "Game yang dikembangkan dalam kelompok dan masih berjalan. Saat ini di tahap pengembangan, dengan situs proyek yang sudah dipasang.",
+    link: { label: "fivelegends.web.id", href: "https://fivelegends.web.id" },
   },
 ];

@@ -1,6 +1,7 @@
 import Image from "next/image";
 import ThemeToggle from "./components/ThemeToggle";
 import {
+  activities,
   profile,
   projects,
   sections,
@@ -42,7 +43,7 @@ export default function Home() {
             </div>
             <figure className="intro__photo">
               <img
-                src="/foto.jpg"
+                src="/profile.jpg"
                 alt="Fiky duduk di lereng bukit menghadap lembah dan pegunungan"
                 width={720}
                 height={900}
@@ -152,9 +153,59 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="section shell" id="latar">
+        <section className="section shell" id="kegiatan">
           <div className="section__head">
             <span className="section__num">03</span>
+            <h2>Kegiatan</h2>
+          </div>
+          <p className="section__note">
+            Di luar pelajaran sekolah: perangkat keras, relawan, dan produk yang
+            masih berjalan.
+          </p>
+
+          <ol className="projects">
+            {activities.map((a) => (
+              <li className="project" key={a.title}>
+                <div>
+                  <h3 className="project__name">{a.title}</h3>
+                  <div className="project__meta">
+                    <span>{a.kind}</span>
+                  </div>
+                </div>
+                <div className="project__body">
+                  <p className="project__summary">{a.body}</p>
+                  {a.images && (
+                    <ul className="evidence" aria-label="Dokumentasi">
+                      {a.images.map((img) => (
+                        <li key={img.src}>
+                          <img
+                            src={img.src}
+                            alt={img.alt}
+                            width={1280}
+                            height={964}
+                            loading="lazy"
+                            decoding="async"
+                          />
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                  {a.link && (
+                    <div className="project__links">
+                      <a href={a.link.href} rel="noopener">
+                        {a.link.label}
+                      </a>
+                    </div>
+                  )}
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        <section className="section shell" id="latar">
+          <div className="section__head">
+            <span className="section__num">04</span>
             <h2>Latar</h2>
           </div>
 
