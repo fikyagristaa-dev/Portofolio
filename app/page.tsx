@@ -2,6 +2,7 @@ import Image from "next/image";
 import ThemeToggle from "./components/ThemeToggle";
 import {
   activities,
+  learningNote,
   profile,
   projects,
   sections,
@@ -90,9 +91,8 @@ export default function Home() {
             <h2>Proyek</h2>
           </div>
           <p className="section__note">
-            Lima proyek yang saya tulis sendiri; setiap tautan membuka repositori aslinya.
+            Dua proyek yang bisa dibuka langsung. Yang lain saya kerjakan di luar GitHub.
           </p>
-
           <ol className="projects">
             {projects.map((p) => (
               <li className="project" key={p.name}>
@@ -151,6 +151,7 @@ export default function Home() {
               </div>
             ))}
           </div>
+          <p className="learning-note">{learningNote}</p>
         </section>
 
         <section className="section shell" id="kegiatan">

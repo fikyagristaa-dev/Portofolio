@@ -36,79 +36,49 @@ export const sections: Section[] = [
 ];
 export const projects: Project[] = [
   {
-    name: "QRIS API",
-    summary:
-      "Layanan yang mengubah QRIS statis milik merchant menjadi QRIS dinamis dengan nominal yang ditentukan, lengkap dengan perhitungan CRC16.",
-    detail:
-      "Dibangun di atas Elysia.js dan Bun, dilengkapi dokumentasi OpenAPI/Swagger serta halaman uji coba. Pengemasan lewat Docker dan nginx untuk pemasangan di server sendiri.",
-    stack: ["TypeScript", "Elysia.js", "Bun", "Docker", "nginx"],
-    repo: "https://github.com/FikyAgristaa-dev/qris-api",
-  },
-  {
-    name: "Judol Hunter",
-    summary:
-      "Alat penelusur situs judi online: crawler mengumpulkan halaman, lalu penapis berbasis Python memeriksa gambar dan teks untuk mengukur indikasi.",
-    detail:
-      "Berisi crawler, ekstraktor nomor rekening bank dan dompet digital yang tercantum di situs, verifikator gambar dengan model visi, penganalisis teks, basis data MySQL, serta dasbor pemantauan berbasis Node.js.",
-    stack: ["Node.js", "Python", "MySQL", "PM2"],
-    repo: "https://github.com/FikyAgristaa-dev/judol-hunter",
-  },
-  {
     name: "Kalmetika",
     summary:
-      "Situs belajar barisan dan deret untuk siswa, berisi materi aritmetika, geometri, deret tak hingga, dan kalkulator langkah penyelesaian.",
+      "Situs belajar barisan dan deret untuk siswa: materi aritmetika, geometri, deret tak hingga, dan kalkulator langkah penyelesaian.",
     detail:
-      "Ditulis tanpa kerangka kerja: HTML, CSS, dan JavaScript murni, dengan halaman terpisah per topik supaya mudah dibaca di ponsel saat belajar.",
+      "Ditulis tanpa kerangka kerja, hanya HTML, CSS, dan JavaScript, dengan halaman terpisah per topik supaya ringan dibuka di ponsel.",
     stack: ["HTML", "CSS", "JavaScript"],
-    repo: "https://github.com/FikyAgristaa-dev/kalmetika",
-  },
-  {
-    name: "KyyProjects",
-    summary:
-      "Modifikasi pustaka Baileys untuk WhatsApp, dipakai sebagai dasar bot pesan otomatis.",
-    detail:
-      "Penyesuaian pada lapisan sesi, proses pemasangan perangkat, dan pesan interaktif, lalu dipakai ulang oleh proyek bot lain di akun yang sama.",
-    stack: ["JavaScript", "Node.js", "WebSocket"],
-    repo: "https://github.com/FikyAgristaa-dev/KyyProjects",
+    demo: "https://kalmetika.netlify.app",
   },
   {
     name: "Kyy Market",
     summary: "Halaman pemasaran untuk layanan hosting dan kebutuhan server.",
     detail:
-      "Satu halaman statis berisi paket layanan, keunggulan, dan jalur pemesanan. Dibuat sebagai latihan menyusun tata letak penjualan yang cepat dimuat.",
+      "Satu halaman statis berisi paket layanan, keunggulan, dan jalur pemesanan. Latihan menyusun tata letak penjualan yang cepat dimuat.",
     stack: ["HTML", "CSS"],
-    repo: "https://github.com/FikyAgristaa-dev/produk",
     demo: "https://produk-kyy.vercel.app",
   },
 ];
 
 export const skillGroups: { area: string; items: string[]; basis: string }[] = [
   {
-    area: "Frontend",
-    items: ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Next.js", "Tailwind CSS"],
-    basis: "Halaman statis, situs belajar, dan portofolio ini sendiri.",
+    area: "Web",
+    items: ["HTML", "CSS", "JavaScript", "PHP"],
+    basis: "Dipakai untuk halaman sekolah, situs Kalmetika, dan tugas pemrograman web.",
   },
   {
-    area: "Backend",
-    items: ["Node.js", "Bun", "Elysia.js", "PHP", "Laravel", "Python", "Express"],
-    basis: "API QRIS, dashboard Judol Hunter, dan tugas sekolah berbasis PHP.",
+    area: "Backend dan data",
+    items: ["Node.js", "MySQL", "Laravel dasar"],
+    basis: "Pernah dipakai di proyek sendiri, masih dalam tahap belajar.",
   },
   {
-    area: "Basis data",
-    items: ["MySQL", "MariaDB", "PostgreSQL"],
-    basis: "Skema dan kueri untuk dashboard serta proyek tugas akhir.",
-  },
-  {
-    area: "Operasional",
-    items: ["Linux", "nginx", "Docker", "PM2", "Git", "GitHub", "Cloudflare"],
-    basis: "Menjalankan sendiri API dan dasbor di VPS, termasuk TLS dan proses latar.",
+    area: "Perangkat dan sistem",
+    items: ["Git", "Linux dasar", "nginx dasar"],
+    basis: "Cukup untuk mengunggah proyek dan menjalankan situs di VPS.",
   },
   {
     area: "Perangkat keras",
-    items: ["Arduino", "Sensor ultrasonik", "Motor DC", "Robot line follower"],
-    basis: "Merakit dan memprogram robot pengikut garis berbasis sensor ultrasonik.",
+    items: ["Arduino", "Sensor ultrasonik", "Robot line follower"],
+    basis: "Merakit dan memprogram robot pengikut garis.",
   },
 ];
+
+export const learningNote =
+  "Saya belum mahir di semua bidang di atas. Saya banyak belajar mandiri, dan memakai AI serta AI agent sebagai pembimbing ketika mengerjakan proyek di waktu luang, lalu memeriksa hasilnya sendiri.";
 
 export const timeline = [
   {
@@ -121,7 +91,7 @@ export const timeline = [
     period: "2024 - sekarang",
     title: "Proyek mandiri",
     place: "Di luar jam sekolah",
-    body: "Membangun API QRIS, alat penelusur judi online, situs belajar matematika, dan bot WhatsApp yang dipakai sendiri maupun oleh orang lain.",
+    body: "Membangun situs belajar matematika, halaman pemasaran layanan, dan bot WhatsApp; belajar lewat proyek kecil yang dipakai sendiri maupun orang lain.",
   },
   {
     period: "2025",
