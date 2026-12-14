@@ -39,4 +39,4 @@ Terang sebagai bawaan, gelap tersedia lewat tombol di kepala halaman. Pilihan pe
 
 ## Catatan
 
-Bagian foto profil belum ada di situs ini. Berkas `profile.jpg` di repositori versi lama bukan foto pemilik situs, jadi tidak dipindahkan ke sini.
+Foto profil di `public/profile.jpg` adalah foto pemilik situs, dipotong persegi 512x512.

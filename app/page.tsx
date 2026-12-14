@@ -1,3 +1,4 @@
+import Image from "next/image";
 import ThemeToggle from "./components/ThemeToggle";
 import {
   profile,
@@ -32,10 +33,24 @@ export default function Home() {
 
       <main id="utama">
         <section className="intro shell">
-          <p className="intro__eyebrow">Pasirian, Lumajang, Jawa Timur</p>
-          <h1>Fiky Putra Agus Risananta</h1>
-          <p className="intro__headline">{profile.headline}</p>
-          <p className="intro__lead">{profile.lead}</p>
+          <div className="intro__main">
+            <div>
+              <p className="intro__eyebrow">Pasirian, Lumajang, Jawa Timur</p>
+              <h1>Fiky Putra Agus Risananta</h1>
+              <p className="intro__headline">{profile.headline}</p>
+              <p className="intro__lead">{profile.lead}</p>
+            </div>
+            <figure className="intro__photo">
+              <img
+                src="/foto.jpg"
+                alt="Fiky duduk di lereng bukit menghadap lembah dan pegunungan"
+                width={720}
+                height={900}
+                loading="eager"
+                decoding="async"
+              />
+            </figure>
+          </div>
 
           <div className="intro__grid">
             <dl className="facts">
@@ -74,8 +89,7 @@ export default function Home() {
             <h2>Proyek</h2>
           </div>
           <p className="section__note">
-            Lima proyek yang saya kerjakan sendiri, diambil dari akun GitHub
-            lama. Setiap tautan membuka repositori aslinya.
+            Lima proyek yang saya tulis sendiri; setiap tautan membuka repositori aslinya.
           </p>
 
           <ol className="projects">
@@ -188,12 +202,6 @@ export default function Home() {
               <a href={profile.github.href} rel="me noopener">
                 <span className="contact__label">GitHub</span>
                 {profile.github.display}
-              </a>
-            </li>
-            <li>
-              <a href={profile.githubDev.href} rel="me noopener">
-                <span className="contact__label">GitHub baru</span>
-                {profile.githubDev.display}
               </a>
             </li>
           </ul>

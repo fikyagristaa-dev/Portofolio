@@ -189,6 +189,49 @@ a:hover {
   border-bottom: 1px solid var(--rule);
 }
 
+.intro__main {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: 1fr;
+  align-items: start;
+}
+
+@media (min-width: 820px) {
+  .intro__main {
+    grid-template-columns: minmax(0, 1fr) 17rem;
+    gap: 3rem;
+  }
+}
+
+.intro__photo {
+  margin: 0;
+  max-width: 17rem;
+}
+
+@media (max-width: 819px) {
+  .intro__photo {
+    max-width: 100%;
+  }
+  .intro__photo img {
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+  }
+}
+
+.intro__photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rule);
+}
+
+.intro__photo figcaption {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  color: var(--muted);
+  margin-top: 0.5rem;
+}
+
 .intro__eyebrow {
   font-family: var(--mono);
   font-size: 0.78rem;

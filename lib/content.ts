@@ -24,8 +24,7 @@ export const profile = {
   email: "fikyagristaa@gmail.com",
   whatsapp: { display: "0858 0280 9249", href: "https://wa.me/6285802809249" },
   instagram: { display: "@kyylats", href: "https://instagram.com/kyylats" },
-  github: { display: "FikyAgristaa", href: "https://github.com/FikyAgristaa" },
-  githubDev: { display: "FikyAgristaa-Dev", href: "https://github.com/FikyAgristaa-Dev" },
+  github: { display: "FikyAgristaa-dev", href: "https://github.com/FikyAgristaa-dev" },
 };
 
 export const sections: Section[] = [
@@ -34,7 +33,6 @@ export const sections: Section[] = [
   { id: "latar", index: "03", title: "Latar" },
   { id: "kontak", index: "04", title: "Kontak" },
 ];
-
 export const projects: Project[] = [
   {
     name: "QRIS API",
