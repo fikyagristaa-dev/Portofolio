@@ -52,6 +52,29 @@ export const projects: Project[] = [
     stack: ["HTML", "CSS"],
     demo: "https://produk-kyy.vercel.app",
   },
+  {
+    name: "TopNesia",
+    summary: "Situs top up game dan PPOB dengan panel admin untuk mengelola katalog dan transaksi.",
+    detail:
+      "Memakai Laravel dan MySQL, dengan katalog produk, keranjang, pembayaran QRIS, dan panel admin untuk memantau pesanan dan stok.",
+    stack: ["PHP", "Laravel", "MySQL", "nginx"],
+    demo: "https://topnesia.web.id",
+  },
+  {
+    name: "Five Legends",
+    summary: "Game edukasi sejarah Indonesia berbasis web, dimainkan di browser tanpa instalasi.",
+    detail:
+      "Dibangun dalam kelompok menggunakan Phaser 3 (frontend) dan FastAPI (backend), dengan fitur gameplay, kuis sejarah, dan sistem akun pemain.",
+    stack: ["Phaser 3", "TypeScript", "FastAPI", "Python", "SQLite"],
+    demo: "https://fivelegends.web.id",
+  },
+  {
+    name: "Panel Pterodactyl",
+    summary: "Panel pengelolaan server game berbasis Pterodactyl di VPS.",
+    detail:
+      "Menangani nginx, sertifikat TLS, Wings daemon, dan pemisahan data antar pengguna.",
+    stack: ["Pterodactyl", "nginx", "MariaDB", "Linux"],
+  },
 ];
 
 export const skillGroups: { area: string; items: string[]; basis: string }[] = [
@@ -111,11 +134,6 @@ export type Activity = {
 
 export const activities: Activity[] = [
   {
-    title: "Robot line follower",
-    kind: "Perangkat keras",
-    body: "Merakit dan memprogram robot pengikut garis hitam, memakai sensor ultrasonik untuk membaca jarak dan menghindari halangan di lintasan.",
-  },
-  {
     title: "Relawan pelatihan Papan Interaktif Digital",
     kind: "Relawan",
     body: "Terlibat dalam pembekalan dan praktik penggunaan Papan Interaktif Digital (PID) untuk 46 guru SMP se-Kabupaten Lumajang. Tugasnya membantu guru mencoba perangkat dan menyiapkan materi ajar di papan.",
@@ -127,22 +145,5 @@ export const activities: Activity[] = [
       { src: "/bukti/pid/pid-5.jpg", alt: "Peserta pelatihan bekerja di meja masing-masing" },
       { src: "/bukti/pid/pid-6.jpg", alt: "Peserta pelatihan menyimak materi di ruangan" },
     ],
-  },
-  {
-    title: "TopNesia",
-    kind: "Produk web",
-    body: "Membangun situs top up game dan PPOB: katalog produk, keranjang, pembayaran, dan panel admin. Laravel, MySQL, dan integrasi API penyedia.",
-    link: { label: "topnesia.web.id", href: "https://topnesia.web.id" },
-  },
-  {
-    title: "Panel Pterodactyl",
-    kind: "Infrastruktur",
-    body: "Bertanggung jawab atas panel pengelola server game berbasis Pterodactyl di VPS, termasuk nginx, TLS, Wings, dan pemisahan data antar pengguna.",
-  },
-  {
-    title: "Five Legends",
-    kind: "Proyek bersama",
-    body: "Game yang dikembangkan dalam kelompok dan masih berjalan. Saat ini di tahap pengembangan, dengan situs proyek yang sudah dipasang.",
-    link: { label: "fivelegends.web.id", href: "https://fivelegends.web.id" },
   },
 ];

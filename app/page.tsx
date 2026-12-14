@@ -91,7 +91,7 @@ export default function Home() {
             <h2>Proyek</h2>
           </div>
           <p className="section__note">
-            Dua proyek yang bisa dibuka langsung. Yang lain saya kerjakan di luar GitHub.
+            Lima proyek: dua bisa dibuka langsung, tiga berjalan di domain sendiri.
           </p>
           <ol className="projects">
             {projects.map((p) => (
