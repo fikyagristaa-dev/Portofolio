@@ -34,6 +34,29 @@ export default function Home() {
       </header>
 
       <main id="utama">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Person",
+              name: profile.fullName,
+              url: "https://fiky-agristaa.vercel.app",
+              email: `mailto:${profile.email}`,
+              jobTitle: "Siswa Rekayasa Perangkat Lunak",
+              address: profile.location,
+              alumniOf: {
+                "@type": "School",
+                name: "SMKN Pasirian",
+              },
+              sameAs: [
+                profile.github.href,
+                profile.instagram.href,
+                profile.whatsapp.href,
+              ],
+            }),
+          }}
+        />
         <section className="intro shell">
           <div className="intro__main">
             <div>
